@@ -1,6 +1,6 @@
 import java.util.*;
 
-class Solution {
+class mergeinterval {
     public int[][] merge(int[][] intervals) {
         if (intervals == null || intervals.length == 0) {
             return new int[0][];
